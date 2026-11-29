@@ -1,0 +1,3 @@
+# Keep DSCH files byte-exact (CRLF line endings)
+*.sch -text
+*.v -text
