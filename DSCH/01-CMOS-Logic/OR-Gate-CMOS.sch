@@ -224,4 +224,4 @@ LIG(250,50,150,50)
 LIG(150,50,150,35)
 LIG(110,85,130,85)
 LIG(130,130,110,130)
-FFIG OR-Gate-CMOS.sch
+FFIG C:\Users\gbpl\Desktop\dsch\Anurudh 27\Implement OR using CMOS Logic.sch
