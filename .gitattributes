@@ -1,3 +1,6 @@
 # Keep DSCH files byte-exact (CRLF line endings)
 *.sch -text
 *.v -text
+
+# DSCH3 schematics are not Scheme code: keep them out of GitHub language statistics
+*.sch linguist-detectable=false
